@@ -1,0 +1,454 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header,
+nav,
+main,
+section,
+article,
+footer,
+form,
+textarea {
+  box-sizing: border-box;
+}
+
+/* Navbar styles */
+nav {
+  background-color: #1f8977;
+  color: black;
+  padding: 1rem 2rem;
+  display: block;
+  box-sizing: border-box;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo styling */
+nav>a>img {
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 2rem;
+}
+
+/* Navbar item styling */
+nav a {
+  text-decoration: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  margin: 0 1rem;
+  display: inline-block;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  vertical-align: middle;
+  font-size: 30px;
+}
+
+
+nav a:hover {
+  background-color: #54dbc5;
+}
+
+
+section h2 {
+  font-size: 2.5rem;
+  color: black;
+}
+
+header {
+  background: url('../img/main.jpg') no-repeat center center/cover;
+  color: black;
+  text-align: center;
+  padding: 10rem 3rem;
+}
+
+header img {
+  width: 120px;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 1rem 0;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+header p {
+  font-size: 2rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  padding: 0.5rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+button {
+  background-color: #54dbc5;
+  color: black;
+  font-size: 1.5rem;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background-color: #3bb6a3;
+}
+
+/*  Responsive layout for smaller screens */
+@media (max-width: 768px) {
+  header {
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+/*About Our shop section */
+section#more-info {
+  text-align: center;
+  width: 100%;
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+section#more-info p {
+  max-width: 100%;
+  background-color: whitesmoke;
+  padding: 1.5rem;
+  border-radius: 8px;
+  color: #000;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin-top: 1rem;
+}
+
+section:nth-of-type(even):not(:last-of-type) {
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+section:nth-of-type(2) {
+  background-image: url('../img/about.jpg');
+}
+
+section:nth-of-type(4) {
+  background-image: url('../img/goggle.jpg');
+}
+
+
+section p,
+section form {
+  max-width: 800px;
+  margin: auto;
+  padding: 1rem;
+  color: #000;
+  border-radius: 8px;
+}
+
+
+section:nth-of-type(even) p,
+section:nth-of-type(even) form {
+
+  color: black;
+}
+
+
+section {
+  width: 100%;
+  padding: 2em;
+  box-sizing: border-box;
+}
+
+article {
+  display: inline-block;
+  width: 23%;
+  margin-right: 1%;
+  margin-bottom: 2em;
+  padding: 1.2em;
+  border: 1px solid #ccc;
+  border-left: 10px solid #54dbc5;
+  border-radius: 10px;
+  vertical-align: top;
+  box-sizing: border-box;
+  text-align: left;
+  transition: background-color 0.3s ease;
+  background-color: rgb(232, 230, 227)
+}
+
+
+article:nth-of-type(4) {
+  margin-right: 0;
+}
+
+article:hover {
+  background-color: #dee6e4;
+}
+
+article h3 {
+  font-size: 2em;
+  color: #007acc;
+  margin-bottom: 0.5em;
+  display: inline-block;
+}
+
+article p {
+  line-height: 1.6;
+  margin: 0.5em 0;
+  font-size: 1.6rem;
+}
+
+.material-icons {
+  vertical-align: middle;
+  font-size: 2em;
+  color: #007acc;
+  margin-right: 0.4em;
+}
+
+article+article {
+  border-top: 2px solid transparent;
+}
+
+/* Responsive: Stack articles on smaller screens */
+@media (max-width: 768px) {
+
+  /* Adjust section padding for smaller screens */
+  section {
+    padding: 1em;
+  }
+
+  article {
+    width: 48%;
+    margin-right: 2%;
+  }
+
+  /* Remove right margin from last article */
+  article:nth-of-type(2n) {
+    margin-right: 0;
+  }
+}
+
+
+
+section:nth-of-type(3) img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  margin-top: 2rem;
+}
+
+/* Team */
+
+section {
+  padding: 2rem;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Extra spacing using box model */
+section h2+p {
+  margin-bottom: 2rem;
+  /* CSS combinator used here */
+  font-size: 2em;
+}
+
+/* Internal team layout */
+section#team>section {
+  text-align: center;
+}
+
+/* Doctor card styles */
+article {
+  display: inline-block;
+  vertical-align: top;
+  width: 45%;
+  margin: 1rem;
+  padding: 1rem;
+
+}
+
+/* Image and caption formatting */
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 1rem;
+}
+
+figcaption h3 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+figcaption p {
+  margin: 0.5rem 0 0;
+  font-size: 1.6em;
+}
+
+
+/*Form*/
+form {
+  display: block;
+  margin: 2rem auto 1rem;
+}
+
+form input,
+form textarea,
+form button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.6em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+form button {
+  background-color: #54dbc5;
+  color: black;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+p {
+  font-size: 1.8rem;
+}
+
+form button:hover {
+  background-color: #00796b;
+}
+
+footer {
+  background-color: #1f8977;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 768px) {
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+    font-size: 20px;
+  }
+
+  nav>a>img {
+    display: block;
+    margin: 0 auto 1rem auto;
+  }
+  article {
+    display: block;
+    width: auto;
+    margin: 1rem auto;
+  }
+
+  figcaption p {
+    font-size: 1em;
+  }
+  nav a {
+    display: block;
+    margin: 0.5rem auto;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header img {
+    width: 90px;
+  }
+  article {
+    width: 100%;
+    margin: 1rem 0;
+  }
+  section:nth-of-type(3) img {
+    width: 90%;
+    margin-top: 1rem;
+  }
+  form {
+    width: 90%;
+    font-size: 0.8rem;
+  }
+  section p,
+  section form {
+    width: 100%;
+    padding: 1rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+   section h2{
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  article {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1.5em;
+  }
+  section {
+    padding: 0.5em;
+  }
+  section#more-info {
+    padding: 2rem 1rem;
+  }
+
+  section#more-info p {
+    font-size: 1rem;
+    padding: 1rem;
+
+  }
+
+  /* Adjust font size of article heading */
+  article h3 {
+    font-size: 1em;
+  }
+
+  article p {
+    font-size: 1em;
+  }
+}
+
+
+/* CSS Combinator */
+article+article {
+  margin-top: 1rem;
+}
